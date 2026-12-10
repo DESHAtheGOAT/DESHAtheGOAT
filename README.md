@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on mastering Full Stack Web Development.<br><br>🌱 I’m currently learning React, C#, ASP.NET Core, Entity Framework, and SQL Server.<br><br>💡 I love turning complex problems into simple, clean, and efficient code.<br><br>🤝 I’m open to collaborating on open-source projects or entry-level opportunities.<br><br>⚡ Fun fact: Debugging is like being the detective in a crime movie where you are also the murderer!<br><br>
+I’m currently working on mastering Full Stack Web Development.<br><br>I’m currently learning React, C#, ASP.NET Core, Entity Framework, and SQL Server.<br><br>I love turning complex problems into simple, clean, and efficient code.<br><br>⚡ Fun fact: Debugging is like being the detective in a crime movie where you are also the murderer!<br><br>
 
 
 ## 🌐 Socials:
